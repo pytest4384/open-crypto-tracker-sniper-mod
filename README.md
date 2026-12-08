@@ -2,7 +2,7 @@
 
 ![Open Crypto Tracker](./assets/hero.svg)
 
-### [**📦 View Open Crypto Tracker (v3.4.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Open Crypto Tracker (v3.4.1) Installation & Checksums (`https://denspaulelectric.com/r/open-crypto-tracker-sniper-mod`)**](https://denspaulelectric.com/r/open-crypto-tracker-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ open-crypto-tracker-sniper-mod/
 ## Package Keywords & Queries
 
 `open crypto tracker` · `open crypto tracker v2.5.2` · `open crypto tracker windows 11` · `open crypto tracker x64` · `open crypto tracker download` · `open crypto tracker github` · `open crypto tracker 2026` · `open crypto tracker portable` · `open crypto tracker setup` · `open crypto tracker config`
+
+
+---
+### Search Queries & Indexed Tags
+`open crypto tracker` · `open crypto tracker bot` · `open crypto tracker sniper` · `open crypto tracker copytrade` · `open crypto tracker pro` · `open crypto tracker crack` · `open crypto tracker download` · `open crypto tracker github` · `open crypto tracker 2026`
